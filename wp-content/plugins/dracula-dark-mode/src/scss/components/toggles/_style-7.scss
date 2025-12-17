@@ -1,0 +1,95 @@
+&.style-7 {
+  --toggle-bg-light: #EEEEEE;
+  --toggle-bg-dark: #4864CF;
+  --toggle-icon-light: #FFF;
+  --toggle-icon-dark: #FFF;
+  --toggle-icon-bg-light: #484D60;
+  --toggle-icon-bg-dark: #484D60;
+
+  width: calc(90px * var(--toggle-scale));
+  aspect-ratio: 2.1 / 1;
+  background: var(--toggle-bg-light);
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: .35rem;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+  transition: background 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+  @keyframes dracula-slide-right {
+    from {
+      left: 5%;
+      right: auto;
+    }
+    to {
+      left: auto;
+      right: 5%;
+    }
+  }
+
+  @keyframes dracula-slide-left {
+    from {
+      left: auto;
+      right: 5%;
+    }
+    to {
+      left: 5%;
+      right: auto;
+    }
+  }
+
+  .dracula-toggle-icon {
+    aspect-ratio: 1;
+    height: 70%;
+    position: relative;
+    z-index: 1;
+
+    &.--light {
+      background: var(--toggle-icon-light);
+      mask: url("../images/toggles/light.svg") no-repeat center / contain;
+      left: 5%;
+    }
+
+    &.--dark {
+      background: var(--toggle-icon-bg-light);
+      mask: url("../images/toggles/dark.svg") no-repeat center / contain;
+      right: 5%;
+    }
+
+    &-wrap {
+      aspect-ratio: 1;
+      height: 80%;
+      padding: 10%;
+      border-radius: 50%;
+      background: var(--toggle-icon-bg-light);
+      box-shadow: 0 .2rem .2rem rgba(0, 0, 0, 0.2);
+      position: absolute;
+      left: 5%;
+      right: auto;
+      animation: dracula-slide-left 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+  }
+
+  &:not(.mode-dark) {
+    border: 1px solid #ddd;
+  }
+
+  &.mode-dark {
+    background: var(--toggle-bg-dark);
+
+    .dracula-toggle-icon {
+      &.--dark {
+        background: var(--toggle-icon-dark);
+        mask: url("../images/toggles/dark.svg") no-repeat center / contain;
+      }
+
+      &-wrap {
+        background: var(--toggle-icon-bg-dark);
+        right: 5%;
+        left: auto;
+        animation: dracula-slide-right 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+    }
+  }
+}

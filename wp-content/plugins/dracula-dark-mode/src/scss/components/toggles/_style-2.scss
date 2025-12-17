@@ -1,0 +1,101 @@
+&.style-2 {
+  --toggle-bg-light: #EEEEEE;
+  --toggle-bg-dark: #484D60;
+  --toggle-icon-light: #FFF;
+  --toggle-icon-dark: #FFF;
+
+  width: calc(90px * var(--toggle-scale));
+  aspect-ratio: 2 / .9;
+  background: var(--toggle-bg-light);
+  border-radius: 100px;
+  display: flex;
+  flex-flow: row;
+  align-items: center;
+  padding: .35rem;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
+  transition: background 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  animation: dracula-slide 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+  @keyframes dracula-slide {
+    from {
+      flex-flow: row-reverse;
+    }
+    to {
+      flex-flow: row;
+    }
+  }
+
+  @keyframes dracula-slide-reverse {
+    from {
+      flex-flow: row;
+    }
+    to {
+      flex-flow: row-reverse;
+    }
+  }
+
+  .dracula-toggle-icon {
+    width: 100%;
+    height: 100%;
+    background-color: var(--toggle-bg-light);
+    mask: url("../images/toggles/light.svg") no-repeat center / contain;
+
+    &-wrap {
+      aspect-ratio: 1;
+      height: 100%;
+      padding: .35rem;
+      border-radius: 50%;
+      background: var(--toggle-bg-dark);
+      box-shadow: 0 .2rem .2rem rgba(0, 0, 0, 0.2);
+    }
+  }
+
+  .dracula-toggle-label {
+    margin-left: auto;
+    color: var(--toggle-bg-dark);
+    margin-right: 5px;
+    line-height: 1;
+    font-size: calc(1rem * var(--toggle-scale));
+  }
+
+  &:not(.mode-dark) {
+    border: 1px solid #ddd;
+
+    .dracula-toggle-label {
+      .--dark {
+        display: none;
+      }
+    }
+  }
+
+  &.mode-dark {
+    background: var(--toggle-bg-dark);
+    flex-flow: row-reverse;
+    animation: dracula-slide-reverse 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+    .dracula-toggle-icon {
+      &-wrap {
+        background: var(--toggle-bg-light);
+      }
+
+      background-color: var(--toggle-bg-dark);
+      mask: url("../images/toggles/dark.svg") no-repeat center / contain;
+    }
+
+    .dracula-toggle-label {
+      color: var(--toggle-bg-light);
+      margin-right: auto;
+
+      .--dark {
+        display: block;
+      }
+
+      .--light {
+        display: none;
+      }
+
+    }
+
+  }
+
+}

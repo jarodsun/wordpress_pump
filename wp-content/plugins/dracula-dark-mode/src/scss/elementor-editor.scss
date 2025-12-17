@@ -1,0 +1,16 @@
+@import "toggle";
+@import "live-edit.scss";
+@import "components/inludes/helpers";
+@import "components/settings/toggles";
+
+
+#elementor-panel .elementor-element .icon .dracula-switch::before {
+  content: "";
+  height: 30px;
+  display: block;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-image: url('../images/dracula-icon.svg');
+}
+

@@ -1,0 +1,4136 @@
+# Copyright (C) 2025 SoftLab
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Dracula Dark Mode 1.3.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/dracula-dark-mode\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-12-05T20:30:59+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: dracula-dark-mode\n"
+
+#. Plugin Name of the plugin
+#: plugin.php
+#: includes/views/getting-started/index.php:16
+#: includes/views/setup.php:14
+#: assets/js/admin.js:1
+msgid "Dracula Dark Mode"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: plugin.php
+msgid "https://softlabbd.com/dracula-dark-mode"
+msgstr ""
+
+#. Description of the plugin
+#: plugin.php
+msgid "Smooth Dark Mode & Better Accessibility for WordPress."
+msgstr ""
+
+#. Author of the plugin
+#: plugin.php
+msgid "SoftLab"
+msgstr ""
+
+#. Author URI of the plugin
+#: plugin.php
+msgid "https://softlabbd.com"
+msgstr ""
+
+#: elementor/class-elementor-settings.php:21
+#: includes/class-metabox.php:24
+msgid "Dark Mode Settings"
+msgstr ""
+
+#: elementor/class-elementor-settings.php:26
+#: includes/class-admin.php:255
+#: includes/class-main.php:104
+msgid "Settings"
+msgstr ""
+
+#: elementor/class-elementor-widget.php:17
+msgid "Dark Mode Switch"
+msgstr ""
+
+#: elementor/class-elementor-widget.php:41
+#: elementor/class-elementor-widget.php:46
+#: includes/class-admin.php:414
+msgid "Switch Style"
+msgstr ""
+
+#: includes/class-admin.php:88
+msgid "Show Dark Mode Toggle"
+msgstr ""
+
+#: includes/class-admin.php:93
+msgid "Show dark mode toggle in the top admin bar."
+msgstr ""
+
+#: includes/class-admin.php:149
+#: includes/functions.php:1168
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/frontend.js:1
+#: assets/js/live-edit.js:1
+#: assets/js/tinymce.js:1
+msgid "Dark Mode"
+msgstr ""
+
+#: includes/class-admin.php:227
+#: includes/functions.php:1165
+#: assets/js/admin.js:1
+#: assets/js/reading-mode.js:1
+msgid "Light"
+msgstr ""
+
+#: includes/class-admin.php:227
+#: includes/functions.php:1166
+#: assets/js/admin.js:1
+#: assets/js/reading-mode.js:1
+msgid "Dark"
+msgstr ""
+
+#: includes/class-admin.php:255
+msgid "Settings - Dracula"
+msgstr ""
+
+#: includes/class-admin.php:260
+msgid "Toggle Builder - Dracula"
+msgstr ""
+
+#: includes/class-admin.php:261
+#: assets/js/admin.js:1
+msgid "Toggle Builder"
+msgstr ""
+
+#: includes/class-admin.php:268
+msgid "Getting Started - Dracula"
+msgstr ""
+
+#: includes/class-admin.php:268
+msgid "Getting Started"
+msgstr ""
+
+#: includes/class-admin.php:275
+msgid "Analytics - Dracula Dark Mode"
+msgstr ""
+
+#: includes/class-admin.php:275
+#: assets/js/admin.js:1
+msgid "Analytics"
+msgstr ""
+
+#: includes/class-admin.php:285
+msgid "Upgrade to Pro - Dracula Dark Mode"
+msgstr ""
+
+#: includes/class-admin.php:286
+msgid "Upgrade"
+msgstr ""
+
+#: includes/class-admin.php:351
+#: includes/class-admin.php:369
+msgid "Dark Mode Switcher"
+msgstr ""
+
+#: includes/class-admin.php:389
+msgid "Add to Menu"
+msgstr ""
+
+#. translators: %s: User feedback
+#: includes/class-ajax.php:51
+msgid "Feedback: %s"
+msgstr ""
+
+#. translators: %s: Website URL
+#: includes/class-ajax.php:54
+msgid "Website URL: %s"
+msgstr ""
+
+#. translators: %s: Plugin name
+#: includes/class-ajax.php:56
+msgid "Feedback for %s"
+msgstr ""
+
+#: includes/class-main.php:40
+#: includes/class-main.php:49
+msgid "Cheating huh?"
+msgstr ""
+
+#: includes/functions.php:343
+msgid "Homepage"
+msgstr ""
+
+#: includes/functions.php:345
+msgid "Search page"
+msgstr ""
+
+#: includes/functions.php:346
+msgid "Tag page"
+msgstr ""
+
+#: includes/functions.php:347
+msgid "Category page"
+msgstr ""
+
+#: includes/functions.php:348
+msgid "Archive page"
+msgstr ""
+
+#: includes/functions.php:349
+msgid "Author page"
+msgstr ""
+
+#: includes/functions.php:350
+msgid "404 error page"
+msgstr ""
+
+#: includes/functions.php:351
+msgid "Login page"
+msgstr ""
+
+#: includes/functions.php:352
+msgid "Register page"
+msgstr ""
+
+#: includes/functions.php:353
+msgid "Lost password page"
+msgstr ""
+
+#: includes/functions.php:1167
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/frontend.js:1
+#: assets/js/live-edit.js:1
+msgid "Light Mode"
+msgstr ""
+
+#: includes/functions.php:1169
+msgid "System Mode"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:6
+msgid "Using Dracula"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:6
+msgid "Dark Mode Plugin"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:7
+msgid "Learn how to easily enable and use dark mode with the Dracula Dark Mode plugin"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:15
+msgid "1. Enable Dark Mode on Site Frontend"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:20
+msgid ""
+"Frontend dark mode refers to the implementation of a dark color scheme on a website frontend while\n"
+"                    users interact. This feature is highly applicable for users when they spend a lot of time on your website’s front\n"
+"                    end."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:25
+msgid "To enable dark mode on the website frontend follow the below steps:"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:30
+msgid "Once frontend dark mode is enabled, you will notice more 2 options below:"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:55
+msgid "2. Enable Dark Mode on Admin Dashboard"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:60
+msgid ""
+"Dracula Dark Mode allows site admins to enable and use dark mode in their admin dashboard.\n"
+"                    This provides a consistent look and feel throughout the site, and can also help to reduce eye strain\n"
+"                    when working in the admin dashboard."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:65
+msgid "To enable the admin dashboard dark mode follow the below steps:"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:72
+msgid "After enabling the dashboard dark mode, you will notice 3 more options below:"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:96
+msgid "3. Create Custom Dark Mode Toggle Button"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:101
+msgid ""
+"You don't have to stick with the toggle buttons we designed for you. Dracula Dark Mode allows to\n"
+"                    create custom dark mode toggle switch buttons. that provides a button builder that gives the ability to\n"
+"                    create and customize the appearance and behavior of the toggle switch button. You can select button layout,\n"
+"                    choose an icon or upload yours, set the button height, width, text & icon color, background color,\n"
+"                    border width and color, border radius, and many more options."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:108
+msgid "Follow the below steps to create a customized toggle button for Dark Mode:"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:111
+msgid "First of all, give a name for the toggle button name in the Toggle Title input field."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:150
+msgid "4. Include/ Exclude any Posts, Pages or Custom Post Types in Dark Mode"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:155
+msgid ""
+"It might be sometimes necessary to exclude or include specific posts, pages, or any custom post\n"
+"                    types in dark mode. Dracula Dark Mode allows to easily include or exclude certain pages, posts, any custom post types\n"
+"                    in dark mode."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:160
+msgid "Follow the below steps to include/ exclude any posts, pages or custom post types:"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:191
+msgid "5. Exclude Specific Sections/ Elements in a Page from Dark Mode"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:196
+msgid ""
+"Dracula Dark Mode also lets you exclude any unwanted sections or elements on a page to be excluded\n"
+"                    from the dark mode. You can exclude any specific sections or elements in a page by using their CSS selectors."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:200
+msgid "Follow the below steps to exclude specific elements in page from dark mode:"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:206
+msgid "From the Exclude Settings field, you have to click on the Add Element button and insert the CSS selector for the element in the input field every time to exclude a new element."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:210
+msgid ""
+"You can use the developer tools built into your web browser to find the CSS selector of an\n"
+"                            element."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:215
+msgid "Right-click on the element you want to select and choose \"Inspect\" from the context menu."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:218
+msgid "The browser's developer tools will open and the element will be highlighted in the HTML code."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:221
+msgid "Look for the element in the HTML and find the CSS class or ID attribute associated with it."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:224
+msgid "Copy the ID or CLASS and use it to exclude the input field preceded by a \".\" for CLASS or \"#\" for ID."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:229
+msgid "You can also easily exclude specific selectors or elements in live edit mode with just one click."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:233
+msgid ""
+"To exclude specific elements in live edit mode, Click the Live Edit Button. Click the\n"
+"                            Excludes Elements menu and then click the Select Element button."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:238
+msgid "Now you can visually select any element on the page by clicking."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:242
+msgid ""
+"The elements will be highlighted while you hover over an element and click on the element\n"
+"                            that you want to exclude and the CSS selector for the element will be automatically inserted in\n"
+"                            the Exclude Elements input field."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:248
+msgid "Save changes when you are done."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:265
+msgid "6. Replace Light Mode Images and Videos In Dark Mode"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:270
+msgid ""
+"Sometimes all the images & videos don\\’t look better in dark mode, and you might want to replace them\n"
+"                    in dark mode. Dracula Dark Mode lets you replace the light-mode images and videos with different images\n"
+"                    and videos in dark mode."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:275
+msgid "Follow the below steps to replace any light mode image in dark mode:"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:291
+msgid "Follow the below steps to replace any light mode videos in dark mode:"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:320
+msgid "7. Customize Dark Mode Preferences in Realtime Preview"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:325
+msgid "Realtime dark mode customization is the most important & unique feature that allows website admins to edit & customize dark mode settings in a real-time preview. For example, color adjustments, toggle switch customization, typography, exclude elements, and custom CSS can be customized."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:328
+msgid "Follow the below steps to customize dark mode settings in realtime preview:"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:331
+msgid "From your admin dashboard navigate to Dracula > Settings page and click the Live Edit button. After clicking the button you will be redirected to the site homepage and can find a widget on the top-right side."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:334
+msgid "You can also show the live edit widget on any page while you are logged in by clicking the Live Edit button from the admin bar on the top of the page while you are browsing the site."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:338
+msgid "You can customize the below dark mode settings in the Live Edit Widget:"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:340
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Colors"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:341
+#: includes/views/getting-started/introduction.php:252
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Color Adjustments"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:342
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Toggle Switch"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:343
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Typography"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:344
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Exclude Elements"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:345
+#: includes/views/getting-started/introduction.php:44
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Custom CSS"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:346
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Image Settings"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:347
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Video Settings"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:364
+msgid "8. Set Page-Specific Dark Mode Settings"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:369
+msgid "Dracula Dark Mode allows you to set and customize every page of your website separately with different dark mode color schemes, switch variations, typography styles, and many others settings."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:372
+msgid "This gives you the flexibility and fully customize controls to present every page of your website more perfectly in dark mode and create a unique experience for the visitors."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:375
+msgid "You can customize the page-specific dark mode settings in 4 ways:"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:407
+msgid "9. How to Enable Reading Mode?"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:412
+msgid "Reading Mode enhances user experience by providing a distraction-free environment, removing clutter from articles and posts for improved focus."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:415
+msgid "It prioritizes readability, accessibility, and ease of navigation, making it an invaluable tool for engaging and effortless content interaction."
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:418
+msgid "To enable Reading Mode, follow the below steps:"
+msgstr ""
+
+#: includes/views/getting-started/basic-usage.php:424
+msgid "After enabling Reading Mode, you will discover more options."
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:7
+#: includes/views/getting-started/introduction.php:187
+msgid "Frontend Dark Mode"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:10
+#: includes/views/getting-started/introduction.php:204
+msgid "Admin Dashboard Dark Mode"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:13
+msgid "Auto Match OS-Theme"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:16
+msgid "Time-based Dark Mode"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:19
+#: includes/views/getting-started/introduction.php:11
+#: assets/js/admin.js:1
+msgid "Default Dark Mode"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:22
+msgid "WordPress Login & Register Page Dark Mode"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:25
+msgid "Multiple Toggle Button Styles"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:28
+#: includes/views/getting-started/introduction.php:289
+msgid "Floating Dark Mode Toggle Button"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:31
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Darken Background Images"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:34
+msgid "Image Brightness, Grayscale and Insert Control"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:37
+msgid "Dynamic Dark Mode Colors"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:40
+msgid "Classic Editor Dark Mode Compatibility"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:43
+msgid "Gutenberg Editor Dark Mode Compatibility"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:46
+#: includes/views/getting-started/introduction.php:7
+msgid "Toggle Button Shortcode"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:49
+#: includes/views/getting-started/introduction.php:48
+msgid "Save User Choice"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:52
+#: includes/views/getting-started/introduction.php:64
+#: assets/js/admin.js:1
+msgid "Keyboard Shortcut"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:55
+msgid "Gutenberg Toggle Button Block (Coming Soon)"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:58
+msgid "Elementor Toggle Button Block (Coming Soon)"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:64
+#: assets/js/admin.js:1
+msgid "Reading Mode"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:68
+#: includes/views/getting-started/introduction.php:303
+msgid "Display Toggle Button in Menu"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:72
+msgid "Dark Mode Based Image Support"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:76
+msgid "Dark Mode Based Video Support"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:80
+msgid "Dark Mode Color Brightness, Contrast, Sepia, and Grayscale Adjustments"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:84
+msgid "Toggle Button Size Customization"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:88
+msgid "Toggle Button Position Customization"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:92
+msgid "Customize Toggle Button Text & Colors"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:96
+msgid "Dark Mode Colors Customization and Multiple Color Presets"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:100
+msgid "Excludes Specific Sections & Elements in a Page"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:104
+msgid "Exclude Pages/ Posts/ Custom Post Types"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:108
+msgid "Custom CSS For Dark Mode"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:112
+msgid "8+ Dark Mode Toggle Button Styles"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:116
+msgid "Enable/ Disable Dark Mode by URL Parameter"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:120
+msgid "Draggable Floating Switch"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:124
+msgid "Dark Mode Based Typography (Font Family + Font Size + Text Stroke)"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:128
+#: includes/views/getting-started/introduction.php:15
+#: assets/js/admin.js:1
+msgid "Performance Mode"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:133
+msgid "Realtime Dark Mode Customization"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:137
+msgid "Page Wise Dark Mode"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:141
+msgid "Custom Dark Mode Toggle Button Builder"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:145
+#: includes/views/getting-started/introduction.php:318
+msgid "14+ Dark Mode Toggle Button Styles"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:149
+msgid "Dashboard Dark Mode for Specific User Roles"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:153
+msgid "Usage Analytics & Email Report (Coming Soon)"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:158
+msgid "Dark Mode Page Transition Animation (coming soon)"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:162
+msgid "Toggle Button Attention Effect Animation (coming soon)"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:173
+msgid "Get Access to Exclusive Features with "
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:175
+msgid "Dracula Dark Mode PRO"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:178
+msgid "The amazing premium features will take your website to the next level."
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:182
+msgid "Upgrade Now"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:188
+msgid "Compare Plans"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:190
+#: includes/views/getting-started/get-pro.php:198
+msgid "Free"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:191
+msgid "vs"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:192
+#: includes/views/getting-started/get-pro.php:199
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Pro"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:197
+msgid "Features"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:228
+msgid "Why wait? Get the %sPRO version%s now!"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:236
+msgid ""
+"Upgrade to Dracula Dark Mode premium now and experience a whole new level of darkness. Get exclusive\n"
+"                features and support the development of this awesome plugin. Don't miss out on the ultimate dark mode experience. Buy now!"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:244
+#: includes/views/getting-started/index.php:55
+msgid "Get PRO"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:251
+msgid "Try all the PRO features, before purchase"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:252
+msgid ""
+"You can try our instant ready-made demo. The demo allows you to experiment with all the functionality of\n"
+"                the plugins on both Front-End and Back-End. Feel free to explore the possibilities and limits of our\n"
+"                plugins to see if it fits your requirements!"
+msgstr ""
+
+#: includes/views/getting-started/get-pro.php:260
+msgid "Try Live Demo"
+msgstr ""
+
+#: includes/views/getting-started/help.php:7
+msgid "1. I have a pre-sale question. How can I get support?"
+msgstr ""
+
+#: includes/views/getting-started/help.php:11
+msgid "For any pre-sale inquiries, please contact us directly by submitting a form here: "
+msgstr ""
+
+#: includes/views/getting-started/help.php:13
+msgid "Contact Us."
+msgstr ""
+
+#: includes/views/getting-started/help.php:18
+msgid "2. I have purchased a plan, but it still shows the free plan. What should I do?"
+msgstr ""
+
+#: includes/views/getting-started/help.php:22
+msgid "After purchase, you should receive a confirmation email containing the PRO download link and license key. If you did not receive it due to email delivery issues, you can access your PRO download and license key from the "
+msgstr ""
+
+#: includes/views/getting-started/help.php:24
+msgid "Freemius Customer Portal."
+msgstr ""
+
+#: includes/views/getting-started/help.php:29
+msgid "3. Where can I find the PRO download link and license key?"
+msgstr ""
+
+#: includes/views/getting-started/help.php:30
+msgid "After purchasing the PRO plugin, download and install it on your website. Deactivate the Free plugin first (your data will remain intact). Once the PRO plugin is installed, activate your license key. For details on where to find the download link and license key, refer to the related FAQ."
+msgstr ""
+
+#: includes/views/getting-started/help.php:34
+msgid "4. Can I use the same license key on my production, staging, and development sites?"
+msgstr ""
+
+#: includes/views/getting-started/help.php:92
+msgid "05. Can I try a live demo version of the plugin?"
+msgstr ""
+
+#: includes/views/getting-started/help.php:97
+msgid "06. Is a trial version of the PRO plugin available?"
+msgstr ""
+
+#: includes/views/getting-started/help.php:102
+msgid "07. Does Dracula Dark Mode works with all WordPress themes?"
+msgstr ""
+
+#: includes/views/getting-started/help.php:103
+msgid "Yes, Dracula Dark Mode has been built to be compatible with all the popular themes like Divi, Avada, Astra, Generatepress, and almost every WordPress compatibility themes."
+msgstr ""
+
+#: includes/views/getting-started/help.php:106
+msgid "08. Can I display dark mode toggle button in menu?"
+msgstr ""
+
+#: includes/views/getting-started/help.php:107
+msgid "Yes, you can display the toggle switch button in any menu of your website. Even you can set the positions of the toggle button at the start or end of the menu."
+msgstr ""
+
+#: includes/views/getting-started/help.php:111
+msgid "09. Can I create & customize my own custom toggle button?"
+msgstr ""
+
+#: includes/views/getting-started/help.php:112
+msgid "Yes, you can create your fully customized own custom toggle button using the Toggle Button builder and display it anywhere on your website using the shortcode. You can also customize the switch color, text, layout, icons and many other options."
+msgstr ""
+
+#: includes/views/getting-started/help.php:116
+msgid "10. Can I replace light mode images & videos in dark mode?"
+msgstr ""
+
+#: includes/views/getting-started/help.php:117
+msgid "Dracula Dark Mode provides an advanced image & video replacement feature where you can replace any light mode images &  any self-hosted, Youtube, Vimeo, or DailyMotion videos in dark mode."
+msgstr ""
+
+#: includes/views/getting-started/help.php:121
+msgid "11. Can I exclude certain sections/ elements in a  page from being affected by the dark mode?"
+msgstr ""
+
+#: includes/views/getting-started/help.php:122
+msgid "Yes, you can exclude certain sections or elements on any page to keep them from being affected by dark mode. You have to use proper CSS selectors for the elements in the Excludes settings to exclude them from the dark mode. Even you can also exclude them by just clicking on the elements when you are in live edit dark mode."
+msgstr ""
+
+#: includes/views/getting-started/help.php:126
+msgid "12. Can I use dark mode on Admin Dashboard?"
+msgstr ""
+
+#: includes/views/getting-started/help.php:127
+msgid "Yes, Dracula Dark Mode allows site admins to enable and use dark mode in their admin dashboard. You can also allow the admin dashboard dark mode based on specific user roles (Administrator, Editor, Subscriber, etc). "
+msgstr ""
+
+#: includes/views/getting-started/help.php:131
+msgid "13. Can I exclude specific posts or pages from dark mode?"
+msgstr ""
+
+#: includes/views/getting-started/help.php:132
+msgid "Yes, Dracula Dark Mode allows you to exclude certain pages, posts, or any custom post types from dark mode from the Excludes settings."
+msgstr ""
+
+#: includes/views/getting-started/help.php:136
+msgid "14. Can I schedule dark mode to turn on and off automatically based on a specific time?"
+msgstr ""
+
+#: includes/views/getting-started/help.php:137
+msgid "Yes, you can schedule dark mode to turn it on and off automatically based on your selected time. This setting will work based on the user's device time zone."
+msgstr ""
+
+#: includes/views/getting-started/help.php:141
+msgid "15. Can I set different color schemes for different pages?"
+msgstr ""
+
+#: includes/views/getting-started/help.php:142
+msgid "Yes, you can set different color schemes for different pages by using our page-wise dark mode feature. Using the page-wise dark mode you can use different color schemes for each page to improve your brand image."
+msgstr ""
+
+#: includes/views/getting-started/help.php:146
+msgid "16. Will Dracula Dark Mode plugin slow my website loading speed?"
+msgstr ""
+
+#: includes/views/getting-started/help.php:147
+msgid "Dracula Dark Mode may have a minimal impact on your site load speed. But we have given ‘Performance Mode’ settings which will improve your website speed loading scripts in a deferred manner to reduce the initial page load time and improve overall website performance."
+msgstr ""
+
+#: includes/views/getting-started/help.php:151
+msgid "17. Why Dark Mode not working properly with caching plugins (WP Rocket, W3 Total Cache, WP Super Cache, LiteSpeed Cache, WP-Optimize, etc)?"
+msgstr ""
+
+#: includes/views/getting-started/help.php:152
+msgid "Dracula Dark Mode plugin relies on multiple JavaScript files and dependencies to work properly. So, if you are using any caching plugins, you have to disable the JavaScript deferred/ delay/ lazy load settings from the caching plugins to make the dark mode work properly."
+msgstr ""
+
+#: includes/views/getting-started/help.php:163
+msgid "Frequently Asked"
+msgstr ""
+
+#: includes/views/getting-started/help.php:164
+msgid "Questions"
+msgstr ""
+
+#: includes/views/getting-started/help.php:166
+msgid "Find quick answers to common queries in our FAQ section."
+msgstr ""
+
+#: includes/views/getting-started/help.php:185
+msgid "Video "
+msgstr ""
+
+#: includes/views/getting-started/help.php:186
+msgid "Tutorials"
+msgstr ""
+
+#: includes/views/getting-started/help.php:188
+msgid "Watch our detailed video tutorials to easily master the plugin—from setup to advanced features."
+msgstr ""
+
+#: includes/views/getting-started/help.php:202
+msgid "Need"
+msgstr ""
+
+#: includes/views/getting-started/help.php:203
+msgid "Help?"
+msgstr ""
+
+#: includes/views/getting-started/help.php:205
+msgid "Read our knowledge base documentation or you can contact us directly."
+msgstr ""
+
+#: includes/views/getting-started/help.php:212
+#: includes/views/getting-started/help.php:215
+#: includes/views/getting-started/help.php:222
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Documentation"
+msgstr ""
+
+#: includes/views/getting-started/help.php:217
+msgid "Check out our detailed online documentation and video tutorials to find out more about what you can do."
+msgstr ""
+
+#: includes/views/getting-started/help.php:230
+#: includes/views/getting-started/help.php:238
+msgid "Get Support"
+msgstr ""
+
+#: includes/views/getting-started/help.php:233
+msgid "Support"
+msgstr ""
+
+#: includes/views/getting-started/help.php:234
+msgid "We have dedicated support team to provide you fast, friendly & top-notch customer support."
+msgstr ""
+
+#: includes/views/getting-started/help.php:248
+msgid "Join our Facebook community?"
+msgstr ""
+
+#: includes/views/getting-started/help.php:250
+msgid "Discuss, and share your problems & solutions for the Dracula Dark Mode WordPress plugin. Let's make a better community, share ideas, solve problems and finally build good relations."
+msgstr ""
+
+#: includes/views/getting-started/help.php:256
+msgid "Join Now"
+msgstr ""
+
+#: includes/views/getting-started/index.php:19
+msgid "Smooth Dark Mode & Better Accessibility for WordPress"
+msgstr ""
+
+#: includes/views/getting-started/index.php:28
+msgid "Introduction"
+msgstr ""
+
+#: includes/views/getting-started/index.php:33
+msgid "Basic Usage"
+msgstr ""
+
+#: includes/views/getting-started/index.php:39
+msgid "Help"
+msgstr ""
+
+#: includes/views/getting-started/index.php:46
+msgid "Changelog"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:8
+msgid "You can display the dark mode toggle button anywhere on your website using the [dracula_toggle] shortcode."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:12
+msgid "Dracula Dark Mode lets you set the dark mode as your website's default theme. Thus, first-time visitors will experience the site in dark mode."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:16
+msgid "The Performance Mode feature enhances website's loading speed by deferring script loading, reducing initial page load times. "
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:19
+#: assets/js/admin.js:1
+msgid "Admin Dark Mode"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:20
+msgid "You can allow other users to use the dark mode color scheme on their backend admin dashboard by selectively certain user roles such as: Administrator, Editor, Author etc."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:23
+msgid "Button Size Customization"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:24
+msgid "Dracula Dark Mode allows you to customize the dark mode toggle button size as small, normal, large or even in a custom width and height of the button."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:27
+msgid "Button Position Customization"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:28
+msgid "You can also set the custom position for the dark mode toggle button as on the left, right, or even can place the toggle button in a specific location on the site for easy access."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:31
+msgid "Dark Mode Based Typography"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:32
+msgid "Dracula Dark Mode allows you to set a different font family with a customized font size when dark mode is enabled  to improve readability and legibility of their website."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:35
+msgid "Exclude Pages/ Posts"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:36
+msgid "Dracula Dark Mode allows to exclude certain pages, posts or any custom post types from dark mode. This can be useful if you want to keep certain pages or posts, in their original light mode when the rest of the website is in dark mode. "
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:39
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Excludes Elements"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:40
+msgid "You can also exclude certain sections and elements of the website from dark mode for having more control over their website's dark mode experience and can help to improve the overall usability of the site."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:45
+msgid "Dracula Dark Mode allows you to add your custom CSS code to customize the appearance of the website both in the light and dark mode."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:49
+msgid "If any user chooses dark mode on their last visit to your website the plugin will remember their preference and automatically load the same mode when they visit the website again. "
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:52
+#: assets/js/admin.js:1
+msgid "Time Based Dark Mode"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:53
+msgid "Dracula Dark Mode allows to schedule the dark mode based on the time of the day. This feature can be useful for users who prefer dark mode during nighttime hours and switch back to light mode during daytime hours."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:60
+msgid "Draggable Switch"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:61
+msgid "You can also enable the draggable switch option to allow users to drag the floating dark mode toggle button to the desired position on the screen."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:65
+msgid "Dracula Dark Mode allows users to switch between light and dark mode using the keyboard shortcut `(Ctrl + Alt + D)`."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:68
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Page Transition Animation"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:69
+msgid "Smooth and stylish transitions when switching between dark and light modes."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:72
+msgid "Toggle Switch Attention Effect"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:73
+msgid "Eye-catching effects on the toggle, ensuring users notice the dark mode option."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:76
+msgid "Gutenberg Toggle Block"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:77
+msgid "Embed a dark mode switch directly within the Gutenberg editor for easy reader access. "
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:80
+msgid "Elementor Toggle Widget"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:81
+msgid "Add a dark mode toggle to your Elementor designs effortlessly."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:89
+msgid "Complete Google Drive integration for WordPress."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:96
+msgid "Live Shoutcast, Icecast and Any Audio Stream Player for WordPress"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:103
+msgid "50+ Fields, Features & Integrations Add-ons for Contact Form 7."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:110
+msgid "Play Audio, Video & Podcasts Easily in WordPress."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:121
+msgid "Quick"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:122
+msgid "Overview"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:124
+msgid "Discover the features and benefits of Dracula Dark Mode"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:130
+msgid "Experience the future of website design with Dracula Dark Mode — the ultimate dark mode plugin for your website. Designed for simplicity and elegance, Dracula Dark Mode effortlessly transforms your site into an eye-friendly dark mode, reducing eye strain and enhancing the browsing experience for your visitors."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:133
+msgid "What sets Dracula Dark Mode apart is its dynamic color generator algorithm. This intelligent feature automatically calculates the optimal dark mode color scheme for your website, adapting seamlessly to your design without the need for complex configurations. It's not just about aesthetics — it's about smart, adaptive design."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:149
+msgid "Let's explore the awesome features of the plugin"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:157
+msgid "Dracula offers two dark mode color generation algorithms: Dynamic and Static.Dynamic automatically adapts to your website’s main color for a personalized dark mode, and Static uses a fixed formula with customizable options for a consistent and balanced dark mode look."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:163
+#: includes/views/getting-started/introduction.php:178
+#: includes/views/getting-started/introduction.php:278
+msgid "Media Player"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:172
+msgid "Reading Mode enhances user experience by providing a distraction-free environment, removing clutter from articles and posts for improved focus. It prioritizes readability, accessibility, and ease of navigation, making it an invaluable tool for engaging and effortless content interaction."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:191
+msgid "Frontend dark mode refers to the implementation of a dark color scheme on a website frontend while users interact. This feature is highly beneficial for the users, offering them a comfortable viewing experience."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:207
+msgid "Dracula Dark Mode also allows site administrators to seamlessly enable dark mode for their admin dashboard. This provides a consistent look and feel and also help to reduce eye strain when working in the admin dashboard."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:213
+msgid "File Uploader"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:223
+#: assets/js/admin.js:1
+msgid "Auto Match OS Theme"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:225
+msgid "Dracula Dark Mode automatically detect user’s device theme and enable website them to match the user device. Users who prefer dark mode will appreciate the effortless transition and consistent experience."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:237
+msgid "Seamless Dark Mode Colors"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:238
+msgid "Dracula Dark Mode use a smart dynamic algorithm to effortlessly create a dark mode color scheme for your website. Additionally, the plugin offers 24+ popular color presets, with the flexibility to customize your own palette."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:255
+msgid "Dracula Dark Mode offers color adjustment options for its dark mode theme, including brightness, contrast, sepia and grayscale. To insure perfect match of the dark theme is with your website design."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:270
+msgid "Dark Mode Instant Preview"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:272
+msgid "Dark Mode plugin features a live edit widget to instantly adjust and see settings like colors, buttons, and typography. Skip back-end edits and easily exclude elements or replace images. It's a real-time view that saves you time."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:291
+msgid "Dracula Dark Mode offers a floating dark mode toggle button with 14+ attractive styles that allows users to easily switch between the light and dark modes. The floating button is designed to provide a convenient and user-friendly way to access the dark mode feature, regardless of where the user is on the website."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:304
+msgid "Dracula Dark Mode also offers to display dark mode the toggle button in the website navigation menu so that users can easily enable dark mode from the menu."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:321
+msgid "Dracula Dark Mode offers a variety of styles for the dark mode toggle button. You can choose from 14+ different toggle button styles, which can be easily customized to match the website's design and branding."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:336
+msgid "Custom Toggle Button Designer"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:338
+msgid "Dracula Dark Mode provides a custom toggle button builder that gives you the ability to create your own customized dark mode toggle button. The Custom Toggle Button builder allows you to create a unique toggle switch button that fits seamlessly with your website's design and branding."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:354
+msgid "Image and Video Replacement"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:356
+msgid "Sometimes all the images & videos don’t look better in dark mode and you might want to replace them in dark mode. Dracula Dark Mode lets you replace the light-mode images and videos with different images and videos in dark mode. "
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:368
+msgid "Classic and Block Editor Compatibility"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:369
+msgid "Dracula Dark Mode is designed to be compatible with both the classic editor and the block editor. This can be a great way to make the editing experience more comfortable for users, especially for those who spend a lot of time editing and creating content in WordPress."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:383
+msgid "Page Specific Dark Mode"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:386
+msgid "Dracula Dark Mode allows you to set and customize every page of your website separately with different dark mode color schemes, switch variations, typography styles, and many others settings. This gives you the flexibility and fully customize controls to present every page of your website more perfectly in dark mode."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:401
+msgid "Usage Analytics Dashboard"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:404
+msgid "Dracula Dark Mode provides a detailed usage analytics report that allows you to track the number of users who use the dark mode, how many times the dark mode is enabled/ disabled, and many other useful information."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:418
+msgid "Packed with extra features and enhancements to fine-tune your media experience."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:439
+msgid "Show More Features"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:445
+msgid "Explore Our Popular Plugins"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:446
+msgid "You Might Love."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:448
+msgid "Dracula Dark Mode is developed by the same team behind some of the most popular WordPress plugins."
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:466
+msgid "New Plugin"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:473
+msgid "Install Now"
+msgstr ""
+
+#: includes/views/getting-started/introduction.php:478
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Learn More"
+msgstr ""
+
+#: includes/views/getting-started/what-new.php:121
+msgid "What's New in the"
+msgstr ""
+
+#: includes/views/getting-started/what-new.php:122
+msgid "Latest Changes"
+msgstr ""
+
+#: includes/views/getting-started/what-new.php:124
+msgid "Check out the latest change logs."
+msgstr ""
+
+#: includes/views/getting-started/what-new.php:146
+msgid "New Features"
+msgstr ""
+
+#: includes/views/getting-started/what-new.php:157
+msgid "Fixes"
+msgstr ""
+
+#: includes/views/getting-started/what-new.php:168
+msgid "Enhancements"
+msgstr ""
+
+#: includes/views/getting-started/what-new.php:178
+msgid "Removes"
+msgstr ""
+
+#: includes/views/getting-started/what-new.php:190
+msgid "Video Overview"
+msgstr ""
+
+#: includes/views/setup.php:10
+msgid "Welcome to "
+msgstr ""
+
+#: includes/views/setup.php:18
+msgid "Let's get you started with a quick setup wizard."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "General"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Advanced"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Colors Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Animation"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Excludes"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Tools"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Get access to Reading Mode, Dark Mode, and all premium customization tools."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Unlock PRO Features"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "SPECIAL 30% OFF"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Explore PRO"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Unlock PRO"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Upgrade to PRO to unlock the feature."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Upgrade to PRO to customize the dark mode appearance in a real-time preview."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Dark Mode Appearance Live Edit"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Live Edit"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Live Edit Dark Mode Appearance"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Saving..."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Save Changes"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Save Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "General Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enable Frontend Dark Mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enable/ disable the dark mode on site frontend."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Set the dark mode as the default mode. Visitors will see the dark mode first visit."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enable/ disable the OS aware mode. If enabled, the dark mode will be automatically enabled when the user's device is in dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Settings saved successfully."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Copied"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Shortcode copied to clipboard"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Are You Enjoying This Plugin?"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Your feedback helps us create a better experience for you."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Yes, I'm enjoying it!"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Not really"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "We're glad to hear that!"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Would you mind taking a few minutes to rate us and write a review?"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Sure, I'd be happy to"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Maybe later"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Sorry to hear that!"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Could you please provide us with some feedback to help us improve?"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enter your feedback here..."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Submit"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Thank you for your feedback!"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "We'll use your feedback to improve our plugin."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/frontend.js:1
+#: assets/js/live-edit.js:1
+msgid "Toggle Dark Mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/frontend.js:1
+#: assets/js/live-edit.js:1
+msgid "Toggle Light Mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/frontend.js:1
+#: assets/js/live-edit.js:1
+msgid "Dark Mode Toggle"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "PRO Feature"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Upgrade to PRO to set custom color"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Color Generator"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Dynamic"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Static"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Choose how dark mode colors are created."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Dynamic adapts automatically from your website base color, while Static applies a fixed formula for consistent output."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Dark to Light"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Dark to Light is a pro feature."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Enable this option if your website has a dark theme and you'd like to offer a light mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Light Mode Color Scheme"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Dark Mode Color Scheme"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Custom color scheme is a pro feature. Upgrade to PRO to customize the dark mode colors."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Auto"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Presets"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Custom"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Choose how the color scheme of your website changes when dark mode is enabled."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Color Preset"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Choose a color preset for the dark mode color scheme."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Select"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Custom Color Presets"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Preset Name"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Set the custom preset name."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Background Color"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Select background color for dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Text Color"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Select text color for dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Link Color"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Select link color for dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Button Background Color"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Select button background color for dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Button Text Color"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Select button text color for dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Input Background Color"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Select input background color for dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Input Text Color"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Select input text color for dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Border Color"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Select border color for dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Scrollbar Dark Mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Disabled"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Set the scrollbar color for dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Scrollbar Color"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Upgrade to PRO to set custom scrollbar color"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Set custom scrollbar color for dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Brightness"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Adjust brightness of dark mode color scheme."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Contrast"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Set the contrast of the dark mode color scheme."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Sepia"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Adjust the sepia of the dark mode color scheme."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Grayscale"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Adjust the grayscale of the dark mode color scheme."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "This style is only available in the Pro version."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "PRO"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Custom Toggles"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Select Background Image"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Select Image"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Select Video"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Select Action"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Switch to Dark Mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Switch to Light Mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Toggle Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Floating Toggle"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Floating Toggle Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Menu Toggle"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Menu Toggle Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Custom Triggers"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Custom Dark Mode Triggers Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "View Documentation"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Show Floating Toggle"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Show/ hide the toggle switch button in the frontend for the users to toggle between the light and dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Display On"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Mobile"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Tablet"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Desktop"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Select the devices on which the toggle switch will be displayed."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Floating Toggle Style"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Choose the style of the floating toggle switch."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Switch Visibility Delay"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Upgrade to PRO enable Delay Toggle Switch."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Display the toggle switch after a specified delay following page load."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Delay Toggle Time"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Set time to show the toggle switch after page load. Default is 5 seconds."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Attention Effect"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "None"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Pulse"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Shake"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Bounce"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Glow"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Shadow"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Ripple"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Rotate"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Flip"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Swing"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Tilt"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Wobble"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Jiggle"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Fade"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Slide"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Color Transition"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Tooltip is a PRO feature. Upgrade to PRO to enable tooltip for the toggle switch."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Choose the attention effect for the toggle switch."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Show Tooltip"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Show/ hide the toggle button tooltip text."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Light Tooltip Text"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Enter the toggle switch button tooltip text for light mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Dark Tooltip Text"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Enter the toggle switch button tooltip text for dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Draggable Floating Toggle"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Upgrade to PRO to enable users to drag and adjust the floating toggle position."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Allow users to drag the floating toggle button to any position on the screen."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Floating Toggle Position"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Upgrade to PRO to set custom floating toggle position."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Left"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Right"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Choose the position of the floating toggle switch."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Toggle Side"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Choose the side of the page where the toggle switch will be shown."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Side Offset"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Set the side offset of the toggle switch from the left or right side of the screen."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Bottom Offset"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Set the bottom offset of the toggle switch from the bottom of the screen."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Absolute Toggle Position"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Upgrade to PRO enable Absolute Toggle position."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Enable to make the floating toggle scroll from it's position with page scrolling."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Navigation Menus Not Supported"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Your active theme is a Block Theme. Block themes do not support classic navigation menus. To display the Dark Mode toggle in a menu, please use the “Dracula Dark Mode Switch” block inside your site’s Navigation block."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Display Toggle In Menu"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Turn on to display the dark mode toggle button in a menu."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Menu Toggle Placement"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Add the Dracula Dark Mode Switch to your WordPress menus"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Drag & drop the Dark Mode Switcher into any menu from Appearance → Menus in your WordPress dashboard."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Open Menu Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Floating Toggle Size"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Menu Toggle Size"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Upgrade to PRO to set custom toggle size."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+#: assets/js/reading-mode.js:1
+msgid "Small"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+#: assets/js/reading-mode.js:1
+msgid "Medium"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+#: assets/js/reading-mode.js:1
+msgid "Large"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Choose the size of the floating toggle switch."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Custom Toggle Size"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Set the custom size (px) of the dark mode toggle button."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Element Selector"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Upgrade to PRO to use the Custom Trigger."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Action"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Add New Trigger"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "You can toggle the dark mode using any custom elements or buttons of your choice."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "System Fonts"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Google Fonts"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Typography Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Change Font"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Use a different font-family for the dark mode scheme."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+#: assets/js/reading-mode.js:1
+msgid "Font Family"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Select a font family for the dark mode scheme."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Font Size"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Set the font-size in the dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Custom Font Size"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Text Stroke"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Set the text stroke in the dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Excludes Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Exclude Posts/ Pages"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Exclude Pages is a PRO feature. Please upgrade to PRO version to use this feature."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Search & select posts/ pages"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Select posts, pages, and custom post types to exclude from dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Exclude All : "
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Except : "
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Search and select posts/pages"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Exclude Taxonomies"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Exclude Taxonomies is a PRO feature. Please upgrade to PRO version to use this feature."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Search & select categories/ tags"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Select categories, tags, and taxonomies to omit posts from dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Search and select category/ tags"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Add Element"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Exclude specific sections/ elements in a page from dark mode. You can use CSS selectors or HTML tags to exclude elements."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Hide Elements"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Hide specific sections/ elements in a page/post. You can use CSS selectors to hide elements."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Normal Mode CSS"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Add normal mode CSS here. This CSS will be applied both in light and dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Upgrade to PRO to unlock custom CSS feature."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Dark Mode CSS"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Add Dark Mode CSS here. This CSS will be applied only when the dark mode is activated."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "You don't need to add any dark mode prefix selectors here. It will be added automatically."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enable Auto-save Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enable automatic saving when you change a setting"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Export Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Export"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Export current settings to a JSON file."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Import Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Import"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Import settings from a JSON file."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Reset Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Reset"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Reset all settings to default."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Sorry, No image found!"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Please try to insert the image link manually."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Ok"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Images Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Image Replacement"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Image Behavior"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Replace specific images when dark mode is enabled."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Light Mode Images"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Enter the image links or select the images that are shown in the light mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Dark Mode Images"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Enter the image links or select the images that will be displayed in the dark mode replacing the light images."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Browse"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Update"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Remove"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Add New Group"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Darken background images on dark mode to make them more readable."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Darken Level"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Set the darken level of the background images on dark mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Low Brightness Images"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Enable low image brightness on dark mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Set the brightness level of the images on dark mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Grayscale Images"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Enable grayscale image on dark mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Grayscale Level"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Set the grayscale level of the images on dark mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Invert Images"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Enable invert colors of images on dark mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Invert Level"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Set the invert level of the images on dark mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Admin Dark Mode Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enable Admin Dark Mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enable/ disable the dark mode in the backend dashboard for the site admins."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "A new Dark Mode color scheme will be added to the admin color scheme settings in the user profile edit page."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Admin Dark Mode Position"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Floating "
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Admin Bar"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Set admin dark monde position for display Admin Dark Mode Toggle Button in Dashboard."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Classic Editor Dark Mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enable/ disable the dark mode in the classic editor."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Block Editor Dark Mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enable/ disable the dark mode in the block editor."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Dark Mode User Roles"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Select the user roles that can use the dark mode in the backend dashboard."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Single"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Blog Page"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Archive Page"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Search Page"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enable Reading Mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Reading Mode is a pro feature. Upgrade to PRO to enable the dark mode reading mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Distraction-free Reading Mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Show/ hide the reading mode button in the frontend for the users to click reading mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Display Post Types"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Display Post Type is a pro feature. Upgrade to PRO to enable the dark mode display post type."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Select the post types, where the Reading Mode button will be displayed."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Pro Feature"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to display the Reading Mode button on "
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Select the pages where the Reading Mode button will be displayed."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Button Style"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to use this button style."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Choose the button style to enable the Reading Mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Button Position"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to use this button position."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Button Label Text"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Reading Mode Button Label is a pro feature. Upgrade to PRO to enable the dark mode reading mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enable Reading Mode button label."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Pro Features"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to use this Label Text."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enter the Reading Mode button label text."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Button Icon"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to use button icon."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Choose the reading mode button icon."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to use custom button icon."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upload Icon"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "You can also upload and select any custom image as the button icon."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Button Size"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to customize the button size."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Choose the button size for the Reader Mode, Text-to-Speech, Translation & Reading Time button."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Button Alignment"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to customize the button alignment."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Center"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Choose the button size."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Set the reading mode button background color."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Set the reading mode button text color."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Preview"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Components"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Show Toolbar"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Show/ hide the toolbar tools for the users in the reading mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Toolbar Tools"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to enable "
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Select the tools that will be displayed in the reading mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Source URL"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to use Source URL."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Show/ hide post/page/article source URL in the reading mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Reading Time"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to use reading time."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Show/ hide the estimated reading time in the reading mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Post Date"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to use show date."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Show/ hide the post publish date in the reading mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Author Name"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to use Author Name."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Show/ hide the author name in the reading mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Open Link in New Tab"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to use Open Link in New Tab."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "If enabled, on Reading Mode all the links in the content will be opened in a new tab."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/reading-mode.js:1
+msgid "Appearance"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Content Width"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Set the reader mode content body width."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Color Theme"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to use Theme."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/reading-mode.js:1
+msgid "System"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Choose the color theme for the reader mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Choose the font family for the reader mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to use Font size."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Set the font-size for the reading mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Progress Bar Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enable Reading Progress"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to use Reading Progress Bar."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Show/ hide the reading progress bar in the general mode posts."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Progress Bar Position"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to use Progress Bar Position."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Select display position reading progress bar."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Progress Bar Color"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Color Mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to change the progress bar color."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Solid"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Gradient"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to customize the progress bar color."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Set the progressbar color."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Progress Bar Height"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to customize the progress bar height."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Set the progressbar height."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Search and select the posts/ pages that you want to exclude from the reading mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Reading Mode Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Reading Mode Button"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Reading Mode Layout"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Advanced Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Start Time"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "End Time"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enable the time-based dark mode to switch your website to dark mode during specific hours, based on the user's local time."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to enable performance mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "URL Parameter"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to enable/disable dark mode by URL parameter."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enable/disable dark mode by adding the following parameter to the URL."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enable dark mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Disable dark mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enable keyboard shortcut to toggle dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Sorry, No video found!"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Please try to insert the video link manually."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Video Replacement"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Video Behavior"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Replace specific videos when dark mode is enabled. You can replace any self-hosted, youtube, vimeo and dailymotion videos."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Light Mode Videos"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Enter the video links or select the videos that are shown in the light mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Dark Mode Videos"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Enter the video links or select the videos that will be displayed in the dark mode replacing the light videos."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Low Brightness Videos"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Enable low video brightness on dark mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Set the brightness level of the videos on dark mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Grayscale Videos"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Enable grayscale video on dark mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Set the grayscale level of the videos on dark mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Animation Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Scale & Fade"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Zoom"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Skew"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Curtain"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Blur"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Twist"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Squeeze"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Wave"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Upgrade to PRO to enable page transition while activating/ deactivating dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Select the animation for dark mode page transition."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Analytics Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enable Analytics"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to Enable Analytics"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enable dark mode usage analytics"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enable User Feedback"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enable user feedback collection for dark mode usage."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "After toggling dark mode 4-5 times, users will be prompted with a feedback form."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "No toggle button created yet!"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Click on the button below to create your first toggle button."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Create new button"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Move"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "All Toggles"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Item"
+msgid_plural "Items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/admin.js:1
+msgid "Columns"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Item(s) selected"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Clear Selection"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Duplicate"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Are you sure?"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "You will not be able to recover this shortcode!"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Yes, delete it!"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Delete"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "ID"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Title"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Shortcode"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Created at"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Actions"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Copy shortcode"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Delete toggle"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "You won't be able to revert this!"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "No, cancel!"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Duplicate toggle"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Edit toggle"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Content Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Button Text"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enter the text for the button."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Show Icon"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Show/ hide the button icon."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Choose Icon"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Choose the button icon. You can also upload your own SVG icon."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upload SVG"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Icon Position"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Before"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "After"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Set the icon position."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Tooltip Text"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Enter the toggle switch button tooltip text."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Button Classes"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Add custom classes to the button."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Style Settings"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Width"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Set the button width."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Padding"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Set the button padding spacing."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Text & Icon Size"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Set the text and icon size."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Text & Icon Spacing"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Set the spacing between the text and icon."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Text & Icon Color"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Set the button text and icon color."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Choose the button background color type."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Set the button background color."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Border Width"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Set the border button width."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Set the border color."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Border Radius"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Set the border radius of the button."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Choose button layout"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Layout"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Content"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Style"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Copy Shortcode"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Updated!"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Toggle has been updated."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Error!"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Something went wrong while updating the toggle."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Deleted!"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Toggle has been deleted."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Something went wrong while deleting the toggle."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Edit Toggle"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Add New Toggle"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Back"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Save"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Add New"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Duplicated!"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Toggle has been duplicated."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Something went wrong."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to create customized dark mode toggle button."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Custom Dark Mode Toggle Button"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Dark Mode Analytics"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "From"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "To"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Filter"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Export Analytics"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "All analytics data has been deleted."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Clear Analytics"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Usage Summary"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Total Users"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Total number of users who visited the site."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Dark Mode Users"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Total number of users who used dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Percentage of Dark Mode Users"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Percentage of users who used dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Daily Dark Mode Activation Chart"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Dark Mode Activation & Deactivation Summary"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Total Activation"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Total number of dark mode activation."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Total Deactivation"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Total number of dark mode deactivation."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Page View Summary"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Total Page Views"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Total number of page views."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Dark Mode Page Views"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Total number of page views in dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Percentage of Dark Mode Page Views"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Percentage of page views in dark mode."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "User Feedbacks"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Message"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Date"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "No data found!"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Failed to load analytics. Please try again."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "No analytics found for the selected date range."
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Upgrade to PRO to access dark mode usage analytics."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Current Page"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Apply the settings to the current page only."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Template"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Apply the settings to all pages of current post type."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Global"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Apply the settings to the entire website."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Saving.."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Adjustments"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Page-Specific Dark Mode"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Enable and customize page-specific dark mode for this page"
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Upgrade to PRO to set page specific dark mode appearance."
+msgstr ""
+
+#: assets/js/admin.js:1
+#: assets/js/elementor-editor.js:1
+#: assets/js/live-edit.js:1
+msgid "Page Specific Dark Mode Appearance"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Skip"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Skip Setup"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Done"
+msgstr ""
+
+#: assets/js/admin.js:1
+msgid "Continue"
+msgstr ""
+
+#: assets/js/reading-mode.js:1
+msgid "Content Width :"
+msgstr ""
+
+#: assets/js/reading-mode.js:1
+msgid "Theme : "
+msgstr ""
+
+#: assets/js/reading-mode.js:1
+msgid "Choose the font family for the reading mode."
+msgstr ""
+
+#: assets/js/reading-mode.js:1
+msgid "Font Size : "
+msgstr ""
+
+#: assets/js/reading-mode.js:1
+msgid "Print"
+msgstr ""
+
+#: assets/js/reading-mode.js:1
+msgid "Table of Contents"
+msgstr ""
+
+#: assets/js/reading-mode.js:1
+msgid "Links"
+msgstr ""
+
+#: assets/js/reading-mode.js:1
+msgid "Auto Scroll"
+msgstr ""
+
+#: assets/js/reading-mode.js:1
+msgid "Full-Screen"
+msgstr ""
+
+#: assets/js/reading-mode.js:1
+msgid "Exit Reading Mode"
+msgstr ""
+
+#: assets/js/reading-mode.js:1
+msgid "Slow"
+msgstr ""
+
+#: assets/js/reading-mode.js:1
+msgid "Fast"
+msgstr ""

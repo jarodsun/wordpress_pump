@@ -1,0 +1,14 @@
+$dracula_color: #675ED5;
+$dracula_color_light: lighten($dracula_color, 10%);
+$dracula_color_dark: darken($dracula_color, 10%);
+
+.wp-block-dracula-switch {
+	.dracula-toggle {
+		pointer-events: none;
+		display: inline-flex;
+	}
+}
+
+@import "../../../src/scss/components/settings/toggles";
+
+

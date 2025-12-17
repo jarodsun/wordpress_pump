@@ -1,0 +1,60 @@
+&.layout-5 {
+  display: inline-flex;
+  flex-direction: column;
+
+  .dracula-toggle-icon {
+    width: calc(var(--toggle-text-size) * 1.8);
+    aspect-ratio: 1;
+    background: var(--toggle-text-color-light);
+    mask: var(--toggle-icon-light);
+
+    &-wrap {
+      width: calc(var(--toggle-width) * var(--toggle-scale));
+      padding: var(--toggle-padding);
+      border-radius: var(--toggle-border-radius);
+      background: var(--toggle-bg-light);
+      box-shadow: 0 .2rem .2rem rgba(0, 0, 0, 0.2);
+      display: flex;
+      align-items: center;
+      border-width: var(--toggle-border-w);
+      border-style: solid;
+      border-color: var(--toggle-border-color-light);
+    }
+  }
+
+  .dracula-toggle-label {
+    margin-top: var(--toggle-icon-spacing);
+    font-size: var(--toggle-text-size);
+    color: var(--toggle-text-color-light);
+
+    &.--dark {
+      display: none;
+    }
+  }
+
+  &.mode-dark {
+
+    .dracula-toggle-icon {
+      background: var(--toggle-text-color-dark);
+      mask: var(--toggle-icon-dark);
+
+      &-wrap {
+        flex-flow: row-reverse;
+        background: var(--toggle-bg-dark);
+        border-color: var(--toggle-border-color-dark);
+      }
+    }
+
+    .dracula-toggle-label {
+      &.--dark {
+        display: block;
+      }
+
+      &.--light {
+        display: none;
+      }
+    }
+
+  }
+
+}

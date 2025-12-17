@@ -1,0 +1,88 @@
+&.style-9 {
+  --toggle-bg-light: url("../images/toggles/toggle9/light-bg.svg") no-repeat center / cover;;
+  --toggle-bg-dark: url("../images/toggles/toggle9/dark-bg.svg") no-repeat center / cover;;
+  --toggle-icon-light: #FFF;
+  --toggle-icon-dark: #FFF;
+  --toggle-icon-bg-light: #4041D8;
+  --toggle-icon-bg-dark: #484D60;
+
+  width: calc(100px * var(--toggle-scale));
+  aspect-ratio: 2 / .9;
+  background: var(--toggle-bg-light);
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: .35rem;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+  transition: background 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+  @keyframes dracula-slide-right {
+    from {
+      left: 5%;
+      right: auto;
+    }
+    to {
+      left: auto;
+      right: 5%;
+    }
+  }
+
+  @keyframes dracula-slide-left {
+    from {
+      left: auto;
+      right: 5%;
+    }
+    to {
+      left: 5%;
+      right: auto;
+    }
+  }
+
+  .dracula-toggle-icon {
+    aspect-ratio: 1;
+    height: 70%;
+    position: relative;
+    z-index: 1;
+
+    &.--light {
+      background: var(--toggle-icon-light);
+      mask: url("../images/toggles/light.svg") no-repeat center / cover;
+      left: 5%;
+    }
+
+    &.--dark {
+      background: var(--toggle-icon-dark);
+      mask: url("../images/toggles/toggle9/dark.svg") no-repeat center / cover;
+      right: 5%;
+    }
+
+    &-wrap {
+      aspect-ratio: 1;
+      height: 80%;
+      padding: .35rem;
+      border-radius: 50%;
+      background: var(--toggle-icon-bg-light);
+      box-shadow: 0 .2rem .2rem rgba(0, 0, 0, 0.2);
+      position: absolute;
+      left: 5%;
+      right: auto;
+      animation: dracula-slide-left 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+  }
+
+  &.mode-dark {
+    background: var(--toggle-bg-dark);
+
+    .dracula-toggle-icon {
+      &-wrap {
+        background: var(--toggle-icon-bg-dark);
+        right: 5%;
+        left: auto;
+        animation: dracula-slide-right 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+    }
+
+  }
+
+}

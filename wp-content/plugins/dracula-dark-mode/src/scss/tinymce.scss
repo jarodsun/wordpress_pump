@@ -1,0 +1,16 @@
+html {
+  --dracula-background: #282a36;
+  --dracula-text: #f8f8f2;
+
+  &[data-dracula-scheme] {
+    .mceContentBody {
+      background: var(--dracula-background);
+      color: var(--dracula-text);
+      h1, h2, h3, h4, h5, h6{
+        color: var(--dracula-text);
+      }
+    }
+
+  }
+
+}
