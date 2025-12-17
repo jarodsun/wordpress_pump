@@ -25,8 +25,7 @@ $classic_grid_settings = get_classic_grid_settings();
             <?php 
             $product_desc = c_list_desc( $product->ID );
             if ( ! empty( $product_desc ) ) {
-                echo '<div class="product-description" style="max-height: 4.5em; overflow: hidden; line-height: 1.5em; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; text-overflow: ellipsis; padding: 1.5rem;">' . esc_html( $product_desc ) . '</div>';
-            }
+                echo '<div class="product-description" style="max-height: 4.5em; overflow: hidden; line-height: 1.5em; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; text-overflow: ellipsis; padding: 1.5rem; font-size: 0.7em;">' . esc_html( $product_desc ) . '</div>';            }
             ?>
             <?php echo $product->archive_price_html() ?>
 			<?php
