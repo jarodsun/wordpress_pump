@@ -1228,7 +1228,10 @@ function ic_catalog_filters_bar() {
     dynamic_sidebar( 'product_sort_bar' );
     $sidebar_content = ob_get_clean();
 
-    if ( ! empty( $sidebar_content ) ) {
+    // 清理内容，移除空白字符和 HTML 标签，检查是否真的有内容
+    $clean_content = trim( strip_tags( $sidebar_content ) );
+    
+    if ( ! empty( $clean_content ) && ! empty( $sidebar_content ) ) {
         echo '<div id="product_filters_bar" class="product-sort-bar ' . design_schemes( 'box', 0 ) . ' ' . apply_filters( 'ic_filters_bar_class', '' ) . '">';
         echo $sidebar_content;
         echo '<div class="clear-both"></div>';

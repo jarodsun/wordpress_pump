@@ -194,6 +194,10 @@ function classic_grid_additional_styling( $styles, $archive_template ) {
 				$styles .= '}';
 			}
 		}
+		// 移动端强制一行显示一个产品
+		$styles .= '@media (max-width: 600px) {';
+		$styles .= '.responsive .classic-grid.archive-listing, .responsive.product-list .classic-grid.archive-listing, .responsive.product-list .classic-grid.archive-listing.last, .responsive.product-subcategories .classic-grid.archive-listing { width: 100% !important; margin-right: 0 !important; clear: both !important; }';
+		$styles .= '}';
 	}
 
 	return $styles;
