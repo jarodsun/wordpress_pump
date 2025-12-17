@@ -1,0 +1,29 @@
+# WordPress 核心文件
+/wp-admin/
+/wp-includes/
+/wp-content/index.php
+/wp-content/languages/
+/wp-content/upgrade/
+
+# 用户上传的文件
+/wp-content/uploads/
+
+# 配置文件（包含敏感信息）
+wp-config.php
+wp-config-docker.php
+
+# 日志文件
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 插件和主题的缓存
+/wp-content/cache/
+
+# 自带且无用的文件
+/license.txt
+/readme.html
+/xmlrpc.php
